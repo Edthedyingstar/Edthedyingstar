@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="80" viewBox="0 0 704 80">
+  <rect x=".5" y=".5" width="703" height="79" rx="9" fill="#111827" stroke="#334155"/>
+  <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Observatory: a telescope and a target star. -->
+    <g transform="translate(74 39)" stroke="#92B9FF">
+      <path d="m-21 2 29-17 5 8-29 17zM-6 4v8m0 0-11 13m11-13 10 13"/>
+      <path d="M20-21v8m-4-4h8" stroke="#BCA9F9"/>
+    </g>
+    <!-- Black hole: a silhouette within an accretion disk. -->
+    <g transform="translate(213 40)">
+      <ellipse rx="27" ry="8" transform="rotate(-16)" stroke="#92B9FF"/>
+      <circle r="13" fill="#0B0F17" stroke="#BCA9F9"/>
+      <path d="M-23 11c12 3 35-5 45-13" stroke="#92B9FF"/>
+    </g>
+    <!-- Relativity: schematic distortion of a reference grid. -->
+    <g transform="translate(352 40)" stroke="#AEADF2">
+      <path d="M-26-17h52m-52 8c17 0 15 3 26 3s9-3 26-3m-52 8C-9-1-11 10 0 10S9-1 26-1m-52 8c17 0 15 12 26 12S9 7 26 7"/>
+      <path d="M-20-17  -24 7m14-24-3 32m13-32v36m10-36 3 32m7-32 4 24" opacity=".6"/>
+    </g>
+    <!-- Physics: superposed oscillations. -->
+    <g transform="translate(491 40)">
+      <path d="M-24 0h48M0-19v38" stroke="#475569"/>
+      <path d="M-24 0c4 0 4-13 12-13s8 13 12 13 4 13 12 13 8-13 12-13" stroke="#92B9FF"/>
+      <path d="M-24 0c4 0 4 7 12 7s8-7 12-7 4-7 12-7 8 7 12 7" stroke="#BCA9F9"/>
+    </g>
+    <!-- Computing: terminal prompt. -->
+    <g transform="translate(630 40)" stroke="#92B9FF">
+      <rect x="-21" y="-16" width="42" height="32" rx="5"/>
+      <path d="m-12-5 6 5-6 5m12 0h10" stroke="#BCA9F9"/>
+    </g>
+  </g>
+</svg>
